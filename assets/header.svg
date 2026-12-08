@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Roger Takemiya — Software, comércio e automação</title>
+<desc id="desc">Capa escura com detalhes verdes. Desenvolvimento full stack, e-commerce, infraestrutura e automação.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1423"/><stop offset="1" stop-color="#111e2a"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a3ffcb" stroke-opacity=".045"/></pattern><linearGradient id="accent"><stop stop-color="#a3ffcb"/><stop offset="1" stop-color="#5dd9ef"/></linearGradient></defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/><rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+<path d="M1010 0L790 420M1160 0L940 420M1310 0L1090 420" stroke="#a3ffcb" stroke-opacity=".09" stroke-width="55"/>
+<rect x="64" y="60" width="36" height="4" rx="2" fill="#a3ffcb"/>
+<text x="114" y="67" fill="#a3ffcb" font-size="13" font-family="monospace" letter-spacing="3">CODE. COMMERCE. AUTOMATION.</text>
+<text x="60" y="160" fill="#f2f6fc" font-size="70" font-weight="700" font-family="Arial, Helvetica, sans-serif" letter-spacing="-3">Roger Takemiya<tspan fill="#a3ffcb">.</tspan></text>
+<text x="64" y="214" fill="#c1cdda" font-size="25" font-family="Arial, Helvetica, sans-serif">Do código à operação. Da ideia ao produto.</text>
+<text x="64" y="278" fill="#a3ffcb" font-size="15" font-family="monospace">FULL STACK / E-COMMERCE / INFRA / AUTOMAÇÃO</text>
+<path d="M64 317H1216" stroke="#ffffff" stroke-opacity=".12"/>
+<text x="64" y="365" fill="#879bad" font-size="14" font-family="monospace">PHP · TypeScript · Python · Magento · WordPress · Shopify</text>
+<text x="1100" y="174" fill="url(#accent)" font-size="76" font-family="monospace" text-anchor="middle">&lt;/&gt;</text>
+<circle cx="1195" cy="361" r="5" fill="#a3ffcb"/>
+</svg>
